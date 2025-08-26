@@ -1,0 +1,25 @@
+{
+  "name": "primereact-toolbar-test",
+  "version": "1.0.0",
+  "description": "A test exercise to learn PrimeReact with a custom toolbar",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "primereact": "^10.5.1",
+    "primeicons": "^7.0.0",
+    "primeflex": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.2.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
